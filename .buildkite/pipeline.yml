@@ -1,0 +1,6 @@
+steps:
+  - label: ":ocean: [dbt v2] Run Tests - Lakecompute"
+    command: |
+      git clone --depth 1 --branch "feature/lake-compute-ci" "git@github.com:fivetran/solution_analytics.git" "/tmp/solution_analytics"
+      cp -r /tmp/solution_analytics/.buildkite/scripts/. ./solution_analytics_scripts
+      ./solution_analytics_scripts/run_warehouse_tests.sh lakecompute v2
