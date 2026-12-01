@@ -1,4 +1,4 @@
-# dbt_amazon_ads v1.5.0
+# dbt_amazon_ads v1.5.0-a1
 
 [PR #69](https://github.com/fivetran/dbt_amazon_ads/pull/69) includes the following updates:
 
