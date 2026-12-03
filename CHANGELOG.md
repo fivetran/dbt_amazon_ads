@@ -1,3 +1,8 @@
+# dbt_amazon_ads v1.5.0
+
+## Feature Update
+- **Lake Compute Compatibility**: Adds support for a Fivetran Managed Data Lake Service (MDLS) destination with [Lake Compute](https://docs.getdbt.com/docs/lake-compute) enabled (requires dbt v2). Lake Compute does not support views, so models that build as views on other destinations build as tables on Lake Compute.
+
 # dbt_amazon_ads v1.4.0
 
 [PR #68](https://github.com/fivetran/dbt_amazon_ads/pull/68) includes the following updates:
