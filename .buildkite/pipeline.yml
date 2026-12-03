@@ -1,6 +1,0 @@
-steps:
-  - label: ":pipeline: (lake compute test)"
-    command: |
-      git clone --depth 1 --branch "feature/lake-compute-ci" "git@github.com:fivetran/solution_analytics.git" "/tmp/solution_analytics"
-      cp -r /tmp/solution_analytics/.buildkite/scripts/. ./solution_analytics_scripts
-      ./solution_analytics_scripts/execute_buildkite_pipeline.sh
