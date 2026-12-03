@@ -7,12 +7,12 @@ models:
     +schema: amazon_ads
     +materialized: table
     intermediate:
-      +materialized: view
+      +materialized: "{{ 'table' if target.type == 'lakecompute' else 'view' }}"
     staging:
       +schema: amazon_ads_source
       +materialized: table
       tmp:
-        +materialized: view
+        +materialized: "{{ 'table' if target.type == 'lakecompute' else 'view' }}"
 
 vars:
   amazon_ads:    
